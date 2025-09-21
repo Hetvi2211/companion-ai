@@ -1,0 +1,5 @@
+# require review from specific people for changes in these folders
+/src/backend/ @backend-username
+/src/frontend/ @frontend-username
+/src/core/ @core-username
+/docker/ @devops-username
