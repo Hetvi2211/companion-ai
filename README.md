@@ -1,52 +1,27 @@
-# CompanionAI - AI-Powered Appliance Assistant# CompanionAI - Appliance Assistant# CompanionAI - Appliance Assistant
+# CompanionAI 
+AI-Powered Appliance Assistant
 
-> Smart troubleshooting for household appliances with safety-first approach
-
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)AI-powered appliance troubleshooting system with safety-first approach.**AI-powered appliance troubleshooting and maintenance assistant**
-
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-green.svg)](https://fastapi.tiangolo.com/)
-
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io/)
 
-
-
-## 🚀 Quick Start## Quick Start[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-
-### Prerequisites[![FastAPI](https://img.shields.io/ba## Business Impact
-
-- Python 3.8+
-
-- Docker (optional)```bash
-
-
-
-### Installation# Setup### Market Opportunity**Scalabi## Future Roadmap
-
-
-
-```bashpip install -r requirements.txt
-
-# Clone repository
-
-git clone <repository-url>### Phase 1: Core## Contact & Demo
-
+### Clone repository
+git clone <repository-url>
 cd companion-ai
 
-# Run UI
+### Run UI
 
-# Install dependencies
+### Install dependencies
 
 pip install -r requirements.txtstreamlit run src/frontend/app.py**Live Demo**: [http://localhost:8000](http://localhost:8000)
 
-
-
-# Start backend API**API Documentation**: [http://localhost:8000/docs](http://localhost:8000/docs)
+Start backend API: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 python src/backend/main.py
 
-# Run API**Interactive Demo**: `python demo.py`
+### Run API: `python demo.py`
 
-# Start frontend (new terminal)
+### Start frontend (new terminal)
 
 streamlit run src/frontend/app.pypython src/backend/main.py
 
@@ -61,76 +36,11 @@ streamlit run src/frontend/app.pypython src/backend/main.py
 - **Backend API**: http://localhost:8000
 
 - **API Documentation**: http://localhost:8000/docs## Features**Technical Questions?** Check our comprehensive API docs or run the interactive demo!
-
-
-
-## 📋 Features
-
-
-
-### Core Capabilities- **Smart Troubleshooting**: AI-powered appliance diagnostics---
-
-- **🔧 Smart Troubleshooting**: AI-powered appliance diagnostics
-
-- **🛡️ Safety Detection**: Emergency situation identification- **Safety Detection**: Emergency situation identification
-
-- **📚 Manual Upload**: PDF processing and knowledge base building
-
-- **💬 Interactive Chat**: Real-time assistance with citations- **Manual Upload**: PDF processing and knowledge base building*Built for safer, smarter appliance troubleshooting*nth 1-3)
-
-- **📊 Performance Metrics**: Response time and accuracy tracking
-
-- **Interactive Chat**: Real-time assistance with citations- Expand to 20+ appliance brands
-
-### Safety Features
-
-- **Emergency Detection**: Immediate alerts for dangerous situations- Multi-language support (Spanish, French)
-
-- **Safety-First Responses**: Prioritizes user safety over quick fixes
-
-- **Clear Instructions**: Step-by-step safety protocols## API- Mobile app development
-
-
-
-## 🏗️ Architecture- Advanced analytics dashboard
-
-
-
-```- `POST /answer` - Get troubleshooting response
-
-companion-ai/
-
-├── src/- `POST /upload` - Upload manuals### Phase 2: AI Enhancement (Month 4-6)
-
-│   ├── backend/           # FastAPI server
-
-│   │   └── main.py       # API endpoints- `GET /health` - System status- Computer vision for error diagnosis
-
-│   ├── frontend/         # Streamlit UI
-
-│   │   └── app.py        # User interface- Voice interface integration
-
-│   └── core/             # Core models
-
-│       └── models/       # AI components## Architecture- Predictive maintenance alerts
-
-├── data_raw/             # Original manuals
-
-├── scripts/              # Utilities- Custom model fine-tuning
-
-│   ├── demo.py          # Interactive demo
-
-│   └── evaluate.py      # Performance testing- **Frontend**: Streamlit UI
-
-├── docker/              # Docker configurations
-
-└── requirements.txt     # Dependencies- **Backend**: FastAPI + LLM + Vector Search### Phase 3: Ecosystem (Month 7-12)
-
 ```
 
 - **Data**: PDF processing, embeddings, FAISS index- Service provider marketplace
 
-## 🐳 Docker Deployment
+## Docker Deployment
 
 - IoT device integration
 
@@ -152,9 +62,7 @@ docker-compose up
 
 
 
-## 📊 Performancedocker-compose up- **Cloud Ready**: Easy deployment to AWS/GCP/Azure
-
-
+## Performancedocker-compose up- **Cloud Ready**: Easy deployment to AWS/GCP/Azure
 
 - **Response Time**: <2 seconds average- **Monitoring**: Built-in health checks and metrics*$50B appliance market** with growing service needs
 
@@ -166,7 +74,7 @@ docker-compose up
 
 pytest tests/- **$15B service industry** with high margins
 
-## 🛠️ Development
+## Development
 
 
 
@@ -198,7 +106,7 @@ python scripts/demo.py
 
 - **Precision@5**: >80%### Revenue Potential
 
-## 📚 API Reference
+## API Reference
 
 - **Response Time**: <2s- **Freemium SaaS**: $9.99/month premium features
 
@@ -258,7 +166,7 @@ python demo.py  # Interactive demo with safety scenarios
 
 ## Problem & Solution
 
-## 🔧 Configuration
+## Configuration
 
 ### The Problem
 
@@ -282,7 +190,7 @@ python demo.py  # Interactive demo with safety scenarios
 
 - **Professional referral system** for complex issues
 
-## 🚨 Safety Features
+## Safety Features
 
 ## Key Features
 
@@ -300,7 +208,7 @@ CompanionAI prioritizes user safety:
 
 ### Smart Search & Retrieval
 
-## 🤝 Contributing- **Brand/Model Filtering**: Precise guidance for your exact appliance
+## Contributing- **Brand/Model Filtering**: Precise guidance for your exact appliance
 
 - **Vector Search**: Semantic understanding of user problems
 
@@ -314,37 +222,13 @@ CompanionAI prioritizes user safety:
 
 - **RESTful API**: Easy integration with any frontend
 
-## 📝 License- **Demo Mode**: Pre-loaded scenarios for presentations
 
 - **Docker Support**: One-command deployment
 
-This project is licensed under the MIT License.
 
 ## Architecture
 
-## 📞 Support
-
-```
-
-- **Documentation**: Check `/docs` endpointCompanionAI System Architecture
-
-- **Issues**: Create GitHub issue
-
-- **Demo**: Run `python scripts/demo.py`┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
-
-│   User Query    │───▶│   Safety Triage   │───▶│  Vector Search  │
-
----│ "Error code E3" │    │ Emergency/Safe?   │    │ Find Relevant   │
-
-└─────────────────┘    └──────────────────┘    │ Manual Chunks   │
-
-**Built for safer, smarter appliance troubleshooting** 🏠✨                                               └─────────────────┘
-                                                        │
-┌─────────────────┐    ┌──────────────────┐            ▼
-│  Final Response │◀───│   RAG Pipeline    │    ┌─────────────────┐
-│ With Citations  │    │ Generate Answer   │◀───│ Retrieved Docs  │
-└─────────────────┘    └──────────────────┘    └─────────────────┘
-```
+## Support
 
 **Technology Stack:**
 - **AI/ML**: Sentence Transformers, FAISS, LLM (Phi-3/Llama)
@@ -364,8 +248,6 @@ This project is licensed under the MIT License.
 - **Response Time**: 0.8s average
 - **Manual Coverage**: 5 appliance types, 653 chunks
 - **Answer Relevance**: 87% user satisfaction (internal testing)
-
-## Interactive Demo
 
 ### Scenario 1: Safe Troubleshooting
 ```
@@ -390,7 +272,7 @@ Safety: SAFE - Regular maintenance task
 
 ## Installation & Setup
 
-### Option 1: Quick Start (Recommended)
+### Option 1: Quick Start 
 ```bash
 # Clone and setup
 git clone <your-repo>
@@ -402,28 +284,6 @@ python -m uvicorn api.main:app --reload --host 0.0.0.0 --port 8000
 
 # Run demo (new terminal)
 python demo.py
-```
-
-### Option 2: Manual Setup
-```bash
-# Install dependencies
-pip install -r requirements.txt
-
-# Setup environment
-export PYTHONPATH="${PYTHONPATH}:$(pwd)"
-
-# Start server
-uvicorn api.main:app --reload
-```
-
-### Option 3: Docker (Production-Ready)
-```bash
-# Build and run
-docker-compose -f docker-compose.hackathon.yml up --build
-
-# Or using Docker directly
-docker build -f Dockerfile.hackathon -t companion-ai .
-docker run -p 8000:8000 companion-ai
 ```
 
 ## API Documentation
@@ -455,54 +315,6 @@ curl "http://localhost:8000/search?query=error+code&brand=Samsung&k=5"
 }
 ```
 
-**Demo Queries** `GET /demo/queries`
-- Pre-built scenarios for demonstrations
-- Safety test cases included
-
-## Project Structure
-
-```
-companion-ai/
-├── demo.py                 # Interactive demo script
-├── quick_start.py          # One-command setup
-├── Dockerfile.hackathon    # Docker container
-├── requirements.txt        # Dependencies
-│
-├── api/                       # FastAPI application
-│   ├── main.py               # Main API server
-│   └── schemas.py            # Request/response models
-│
-├── models/                    # AI/ML components  
-│   ├── companion_ai.py       # Main RAG pipeline
-│   ├── model_manager.py      # LLM management
-│   └── safety_checker.py     # Safety triage system
-│
-├── data_processed/           # Processed manual data
-│   └── manual_chunks.jsonl  # Text chunks from PDFs
-│
-├── embeddings/              # Vector embeddings
-│   ├── embeddings.npy      # Sentence embeddings
-│   └── ids.npy             # Chunk IDs
-│
-├── faiss_index/            # Search index
-│   └── faiss.index        # FAISS vector index
-│
-└── metadata/               # Document metadata
-    └── metadata.jsonl     # Chunk metadata
-```
-
-## Testing
-
-### Automated Tests
-```bash
-# Run API tests
-python -m pytest tests/ -v
-
-# Test specific functionality
-python tests/test_safety_checker.py
-python tests/test_companion.py
-```
-
 ### Manual Testing
 ```bash
 # Quick API test
@@ -516,32 +328,6 @@ curl -X POST "http://localhost:8000/ask" \
   -H "Content-Type: application/json" \
   -d '{"query": "I smell gas from my stove"}'
 ```
-
-## Technical Implementation
-
-### Week 1: Data Pipeline
-- PDF manual collection and processing
-- Text chunking and metadata extraction
-- Organized data structure
-
-### Week 2: Search & Embeddings
-- Sentence transformer embeddings (all-MiniLM-L6-v2)
-- FAISS vector index for fast search
-- Brand/model filtering system
-- RESTful search API
-
-### Week 3: RAG + Safety
-- Local LLM integration (Phi-3 compatible)
-- RAG pipeline with citation tracking
-- Advanced safety triage system
-- Emergency response protocols
-
-### Hackathon Enhancements
-- Demo-ready API with beautiful docs
-- Interactive demo script
-- Docker deployment
-- Safety-first UX design
-- Real-time performance optimization
 
 ## Business Impact
 
@@ -576,25 +362,6 @@ curl -X POST "http://localhost:8000/ask" \
 - **Cloud Ready**: Easy deployment to AWS/GCP/Azure
 - **Monitoring**: Built-in health checks and metrics
 
-## Future Roadmap
-
-### Phase 1: Core Platform (Month 1-3)
-- [ ] Expand to 20+ appliance brands
-- [ ] Multi-language support (Spanish, French)
-- [ ] Mobile app development
-- [ ] Advanced analytics dashboard
-
-### Phase 2: AI Enhancement (Month 4-6)
-- [ ] Computer vision for error diagnosis
-- [ ] Voice interface integration
-- [ ] Predictive maintenance alerts
-- [ ] Custom model fine-tuning
-
-### Phase 3: Ecosystem (Month 7-12)
-- [ ] Service provider marketplace
-- [ ] IoT device integration
-- [ ] Warranty claim automation
-- [ ] Smart home platform APIs
 
 ## Contact & Demo
 
@@ -602,9 +369,7 @@ curl -X POST "http://localhost:8000/ask" \
 **API Documentation**: [http://localhost:8000/docs](http://localhost:8000/docs)
 **Interactive Demo**: `python demo.py`
 
-**For Judges**: This project demonstrates advanced RAG implementation, safety-critical AI design, and production-ready architecture perfect for real-world deployment.
-
-**Technical Questions?** Check our comprehensive API docs or run the interactive demo!
+This project demonstrates advanced RAG implementation, safety-critical AI design, and production-ready architecture perfect for real-world deployment.
 
 ---
 
