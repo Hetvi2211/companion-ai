@@ -496,8 +496,8 @@ def get_brand_model_suggestions(brand: str) -> List[str]:
 def call_api(query: str, brand: str = None, model: str = None) -> Dict[str, Any]:
     """Call the CompanionAI API"""
     try:
-        # Use the restructured backend API
-        api_url = "http://localhost:8000/answer"
+        # Use the CompanionAI backend API
+        api_url = "http://localhost:8002/answer"
         
         payload = {
             "query": query,
